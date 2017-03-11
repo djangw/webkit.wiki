@@ -13,7 +13,7 @@ Visit [WebKit on GitHub](https://github.com/WebKit/webkit) or [WebKit Project Ho
 You need Android SDK and NDK to build. If you need to know what to do for setup, visit [Android Developers](https://developer.android.com/ndk/index.html) and [Android NDK](https://developer.android.com/ndk/index.html).
 You also need CMake, Python, Ruby and Java 1.7 to accomplish the building.
 
-* Test build host system is Ubuntu Linux 64bit.
+* Tested build host system is Ubuntu Linux 64bit.
 * Tested NDK versions are r12 and r12b. 
 
 First, download WebKitLibraries package for android and put the contents under WebKitLibraries/android.
@@ -70,7 +70,7 @@ WebKit for Android is built on unique projects you might found interesting. To c
 
 ## Contribute
 
-You're welcome to contribute. Be sure to check out the instructions first which can be found on [Contributing Code](https://webkit.org/contributing-code/).
+You're welcome to contribute. Be sure to read the instructions first which can be found on [Contributing Code](https://webkit.org/contributing-code/).
 
 ## Copyrights
 
