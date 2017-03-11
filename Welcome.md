@@ -1,5 +1,5 @@
 This page also can be found on [webkit-android](https://github.com/daewoong-jang/webkit-android).
-You can download the library packages described below.
+You can download the library packages(described below) there.
 
 # WebKit for Android
 
